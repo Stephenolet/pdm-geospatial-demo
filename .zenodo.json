@@ -1,0 +1,21 @@
+{
+  "upload_type": "software",
+  "title": "PDM Geospatial and Data Quality Demo",
+  "creators": [
+    {
+      "name": "Olet, Stephen Charles",
+      "affiliation": "International Rescue Committee, Uganda",
+      "orcid": "0009-0003-1703-4522"
+    }
+  ],
+  "description": "Schematic synthetic example of site-level post-distribution monitoring summaries and data-quality follow-up. The diagram is not geographically accurate and contains no project records, real maps, coordinates, or reported results.",
+  "version": "0.1.0",
+  "license": "MIT",
+  "keywords": [
+    "post-distribution monitoring",
+    "geospatial",
+    "data quality",
+    "synthetic data",
+    "humanitarian monitoring"
+  ]
+}

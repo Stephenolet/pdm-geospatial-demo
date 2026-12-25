@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PDM Geospatial and Data Quality Demo</title>
+  <style>
+    :root{font-family:Inter,"Segoe UI",Arial,sans-serif;color:#20313b;background:#f3f6f5}*{box-sizing:border-box}body{margin:0;padding:30px}main{max-width:1050px;margin:auto}.notice{padding:11px 14px;border:1px solid #b9d9d2;border-radius:10px;background:#eaf5f1;color:#176b67;font-size:12px;font-weight:700}.head{display:flex;justify-content:space-between;align-items:end;margin:24px 0 16px;gap:18px}h1{margin:0;font-size:25px}p{color:#64737d;line-height:1.5}.card{background:#fff;border:1px solid #e1e9e6;border-radius:14px;padding:18px;box-shadow:0 8px 24px #1d343d0a}.grid{display:grid;grid-template-columns:1.1fr 1fr;gap:14px}.schematic{width:100%;height:auto}.site{fill:#dff0ec;stroke:#247a70;stroke-width:3}.site-label{font:600 12px Inter,"Segoe UI",Arial,sans-serif;fill:#28424d}.route{stroke:#9ab6ae;stroke-width:2;stroke-dasharray:5 6;fill:none}.metric{display:grid;grid-template-columns:1fr auto;gap:4px;padding:12px 0;border-bottom:1px solid #edf1ef}.metric:last-child{border:0}.metric span{color:#5f6e77;font-size:13px}.metric strong{font-size:16px}.sub{grid-column:1;color:#88939a;font-size:11px}table{width:100%;border-collapse:collapse;margin-top:12px}th,td{text-align:left;padding:11px;border-bottom:1px solid #edf1ef;font-size:12px}th{font-size:10px;text-transform:uppercase;color:#72818b}.foot{margin-top:16px;font-size:11px}@media(max-width:700px){body{padding:16px}.head{display:block}.grid{grid-template-columns:1fr}h1{font-size:21px}}
+  </style>
+</head>
+<body><main>
+  <div class="notice">Synthetic demonstration · No real sites, coordinates, households, or survey responses</div>
+  <header class="head"><div><h1>PDM site summary</h1><p>Fictional aggregate values with a schematic, non-geographic site diagram.</p></div><strong>4 demo sites</strong></header>
+  <section class="grid">
+    <article class="card"><h2>Fictional site layout</h2>
+      <svg class="schematic" viewBox="0 0 500 300" role="img" aria-label="Schematic diagram of four fictional sites">
+        <path class="route" d="M100 90 L270 80 L370 190 L170 220 Z M100 90 L370 190 M270 80 L170 220"/>
+        <circle class="site" cx="100" cy="90" r="25"/><text class="site-label" x="66" y="135">Site A</text>
+        <circle class="site" cx="270" cy="80" r="25"/><text class="site-label" x="238" y="125">Site B</text>
+        <circle class="site" cx="370" cy="190" r="25"/><text class="site-label" x="338" y="235">Site C</text>
+        <circle class="site" cx="170" cy="220" r="25"/><text class="site-label" x="138" y="265">Site D</text>
+      </svg>
+      <p class="foot">Schematic only, no coordinates or geographic scale.</p>
+    </article>
+    <article class="card"><h2>Example review indicators</h2>
+      <div class="metric"><span>Sample forms received</span><strong>14 / 16</strong><small class="sub">Fictional reporting completeness</small></div>
+      <div class="metric"><span>Records for follow-up</span><strong>3</strong><small class="sub">Invented data-quality flags</small></div>
+      <div class="metric"><span>Median review time</span><strong>2 days</strong><small class="sub">Illustrative workflow measure</small></div>
+    </article>
+  </section>
+  <section class="card" style="margin-top:14px"><h2>Fictional aggregate status</h2><table><thead><tr><th>Site</th><th>Forms</th><th>Review flags</th><th>Status</th></tr></thead><tbody>
+    <tr><td>Site A</td><td>4 / 4</td><td>0</td><td>Reviewed</td></tr><tr><td>Site B</td><td>3 / 4</td><td>1</td><td>Follow-up</td></tr><tr><td>Site C</td><td>4 / 4</td><td>1</td><td>Follow-up</td></tr><tr><td>Site D</td><td>3 / 4</td><td>1</td><td>Follow-up</td></tr>
+  </tbody></table></section>
+</main></body></html>
