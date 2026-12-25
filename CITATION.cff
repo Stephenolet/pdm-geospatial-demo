@@ -3,7 +3,9 @@ message: "If you use this work, please cite it using the metadata below."
 title: "PDM Geospatial and Data Quality Demo"
 type: software
 version: 0.1.0
-date-released: 2026-12-07
+doi: 10.5281/zenodo.25623535
+repository-code: "https://github.com/Stephenolet/pdm-geospatial-demo"
+date-released: 2026-12-25
 license: MIT
 authors:
   - family-names: Olet
