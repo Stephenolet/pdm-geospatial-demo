@@ -9,7 +9,7 @@
     }
   ],
   "description": "Schematic synthetic example of site-level post-distribution monitoring summaries and data-quality follow-up. The diagram is not geographically accurate and contains no project records, real maps, coordinates, or reported results.",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "license": "MIT",
   "keywords": [
     "post-distribution monitoring",
